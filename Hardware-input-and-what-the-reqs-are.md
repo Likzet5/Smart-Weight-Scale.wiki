@@ -22,4 +22,12 @@
 * Possible to build housing around
 
 # Candidates
+## SOC
+The Nano ESP32 S2
+Arduino Nano variant? 12 bit ADC
+ESP32 12 bit ADC, Wifi, Bluetooth
+Raspberry PIE as development and testing on SBC(Too big formfactor)
+
+## Strain gauge
+
 
