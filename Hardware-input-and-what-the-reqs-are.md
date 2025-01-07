@@ -13,7 +13,7 @@
 # Basic needs on built-in ADC:
 * Basic strain gauge interface
 * Precision 50 gram. Based on a max load of 250kg. 
-* Bit precision needs to be 250 000g / (bit precision) = 50g -> bit precision = 1 0011 1000 1000 bin -> **13 bits**. This allows for a 13bit ADC with 50 grams precision up to 409 550 grams. A 12 bit ADC allows up to up to 204 750 grams with the same 50 gram precision. Maybe 50g is not a requirement? 
+* Bit precision needs to be 250 000g / (bit precision) = 50g -> bit precision = 1 0011 1000 1000 bin -> **13 bits**. This allows for a 13bit ADC with 50 grams precision up to 409 550 grams. A 12 bit ADC allows up to up to 204 750 grams with the same 50 gram precision. Maybe 50g is not a requirement? 100g is enough to have. Lessens the data needed to be transmitted as well. 
 
 # Basic needs Strain gauge:
 * 150-300 kg max load. Maybe offer different sizes? Max loads for different applications?
