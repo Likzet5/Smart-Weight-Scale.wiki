@@ -23,7 +23,8 @@
 
 # Candidates
 ## SOC
-The Nano ESP32 S2
+The Nano ESP32 S2 - Seems to have some issues with analog reading at the same time Bluetooth or Wifi is running. 
+Raspberry PIE RP2040
 Arduino Nano variant? 12 bit ADC
 ESP32 12 bit ADC, Wifi, Bluetooth
 Raspberry PIE as development and testing on SBC(Too big formfactor)
