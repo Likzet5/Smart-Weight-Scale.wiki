@@ -1,12 +1,18 @@
 # Data flows
-Loadcell/Strain gauge -> ADC -> MCU -> Bluetooth/Wifi -> App or Website hosted on MCU. 
+Loadcell/Strain gauge -> ADC -> MCU -> Data: Current weight or a vector with weights all with corresponding timestamp over Bluetooth/Wifi -> App or Website hosted on MCU. 
 
+## Filtering
 ADC/MCU reads values from the loadcell with at least 100 SPS(to be revised). Don't know yet if some filtering shall be done on the MCU. Current implementation on the RPie solution is looking on 3 values and will sort the current value out if the diff is to great to be possible. **Research needs to be done to find what the max RFD(Rate of force development) people have and leave in some more room. ** Filtering of unlikely values could be done on the MCU and then average filtering could be done on the receiver end unless the means high amount of data and powerdraw compare to doing the filtering on the MCU.
 Reason for MCU filtering: 
 * Sends less data to the receiver - Potentially less power draw?
 * Less compute on the app/website
 
-
 Reason for receiver filtering:
 * Makes updates easier if there needs to be any adjustments to the filtering. As its only to the app and not to the MCU. (Though if the MCU is hosting the webserver and website it still needs to be updated...)
-* 
+
+NEW proposal is to make the values configurable from the website/app. No need to update the MCU if the filtering is wrong. Just set new parameter values for the filter. 
+
+## APP/Website
+Need to talk to someone that have experience with android and website setups.
+The reason to have both Wi-Fi and Bluetooth is to make the Smart scale available to all kinds of users. Both in the phone but also on PC. Websites is easier to go to than a app. Alternative to a webpage would to be running a .exe on the PC. But that would create its own problems. 
+Idea was to create a simple app that connects to the device via Bluetooth to make that part seamless and then the app just runs a website directly from the MCU, idk if that's possible(Seems its not). Option is to be able to have both webserver and website on the MCU, and being able to toggle Bluetooth for phone connection and to Wi-Fi to connect via IP.  Via Bluetooth data is sent to the APP and everything is shown and done in the APP. Via Wi-fi the website is hosted on the MCU and then updated via WebSocket(most stable from previous testing compared to http request). 
