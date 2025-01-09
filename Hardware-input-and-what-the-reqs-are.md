@@ -24,7 +24,7 @@
 # Candidates
 ## SOC
 * The Nano ESP32 S2 - Seems to have some issues with analog reading at the same time Bluetooth or Wifi is running. 
-* Raspberry PIE RP2040/RP2035 - There is versions using the RP2035 in a much smaller formfactor that could be used. Need to research what options there is. 
+* Raspberry PIE PICO 1 RP2040/ 2 RP2035 W - There is versions using the RP2035 in a much smaller formfactor that could be used. Need to research what options there is. 
 * Arduino Nano variant? 12 bit ADC
 * ESP32 12 bit ADC, Wifi, Bluetooth
 * Raspberry PIE as development and testing on SBC(Too big formfactor)
