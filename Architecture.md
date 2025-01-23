@@ -16,3 +16,8 @@ NEW proposal is to make the values configurable from the website/app. No need to
 Need to talk to someone that have experience with android and website setups.
 The reason to have both Wi-Fi and Bluetooth is to make the Smart scale available to all kinds of users. Both in the phone but also on PC. Websites is easier to go to than a app. Alternative to a webpage would to be running a .exe on the PC. But that would create its own problems. 
 Idea was to create a simple app that connects to the device via Bluetooth to make that part seamless and then the app just runs a website directly from the MCU, idk if that's possible(Seems its not). Option is to be able to have both webserver and website on the MCU, and being able to toggle Bluetooth for phone connection and to Wi-Fi to connect via IP.  Via Bluetooth data is sent to the APP and everything is shown and done in the APP. Via Wi-fi the website is hosted on the MCU and then updated via WebSocket(most stable from previous testing compared to http request). 
+
+To investigate more is Web-Bluetooth over BLE. Its possible to use BLE with GATT and host a webpage(like on GitHub) and connect to a device with a custom GATT service. The sender/MCU will act as a server and a PC or Mobile will act as a Client requesting data from the Server. 
+Android have a min 7,5ms delay over BLE, IOS have a min 20ms. 
+From Wiki: "The bit rate is 1 Mbit/s (with an option of 2 Mbit/s in Bluetooth 5), and the maximum transmit power is 10 mW (100 mW in Bluetooth 5)."
+-> 1/0,02 = 50 SPS -> 20 000 bit per Sample. 
