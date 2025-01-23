@@ -4,7 +4,7 @@
 * Bluetooth
 * Delay no more than 50-100ms (Subject to change). Want data to update as much in realtime as possible. Bluetooth seems to be no more than a max of 25-30ms which should be okay. Some jitter could be tolerated as that could be filtered in the displayed data. 
 * Small formfactor for small packing
-* Built in ADC to reduce cables and formfactor. -< Not possible as i need Wheatstone bridge sensor support. Usually MCU don't have that support.
+* Built in ADC to reduce cables and formfactor. <- Not possible as i need Wheatstone bridge sensor support. Usually MCU don't have that support.
 * Realtime clock for timestamps
 
 ## Maybes:
