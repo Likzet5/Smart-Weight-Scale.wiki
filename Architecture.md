@@ -20,4 +20,4 @@ Idea was to create a simple app that connects to the device via Bluetooth to mak
 To investigate more is Web-Bluetooth over BLE. Its possible to use BLE with GATT and host a webpage(like on GitHub) and connect to a device with a custom GATT service. The sender/MCU will act as a server and a PC or Mobile will act as a Client requesting data from the Server. 
 Android have a min 7,5ms delay over BLE, IOS have a min 20ms. 
 From Wiki: "The bit rate is 1 Mbit/s (with an option of 2 Mbit/s in Bluetooth 5), and the maximum transmit power is 10 mW (100 mW in Bluetooth 5)."
--> 1/0,02 = 50 SPS -> 20 000 bit per Sample. 
+-> 1/0,02 = 50 SPS -> 1 Mbit/s / 50 SPS -> 20 000 bit per Sample. 
