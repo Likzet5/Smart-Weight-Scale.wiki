@@ -21,3 +21,7 @@ To investigate more is Web-Bluetooth over BLE. Its possible to use BLE with GATT
 Android have a min 7,5ms delay over BLE, IOS have a min 20ms. 
 From Wiki: "The bit rate is 1 Mbit/s (with an option of 2 Mbit/s in Bluetooth 5), and the maximum transmit power is 10 mW (100 mW in Bluetooth 5)."
 -> 1/0,02 = 50 SPS -> 1 Mbit/s / 50 SPS -> 20 000 bit per Sample. 
+
+# Resources
+## App
+* https://docs.flutter.dev/get-started/install/windows/mobile
