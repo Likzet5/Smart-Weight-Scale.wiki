@@ -43,3 +43,4 @@ Did some tests using a temperature BLE service as a server on the PICO 2w. Works
 * https://googlechrome.github.io/samples/web-bluetooth/index.html
 * https://webbluetoothcg.github.io/web-bluetooth/#introduction
 * https://djajafer.medium.com/building-a-web-bluetooth-serial-monitor-for-raspberry-pico-wireless-24fa62735293
+* https://jimmywongiot.com/2019/08/13/advertising-payload-format-on-ble/
