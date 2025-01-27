@@ -1,8 +1,10 @@
 # Data flows
 Loadcell/Strain gauge -> ADC -> MCU -> Data: Current weight or a vector with weights all with corresponding timestamp over Bluetooth/Wifi -> App or Website hosted on MCU. 
 
+2025-01-27: Loadcell/Strain gauge -> ADC(Wheatstone bridge, currently HX711) <-> MCU (BLE GATT Server setup, ADC control (start-up and shut-down), Tx: Timestamp/Loadcell-data/Handshakes, Rx: Parameters: filtering/Minimum value/Reset) -> BLE GATT UART Service <-> BLE GATT UART Client + Web Bluetooth (PC, Phone, Any BLE compliant device + Web Bluetooth support such as Google Chrome)) <-> Webserver/Webpage Hosting the UI and interface to the system (Can be hosted anywhere just need to protect project sensitive code)
+
 ## Filtering
-ADC/MCU reads values from the loadcell with at least 100 SPS(to be revised). Don't know yet if some filtering shall be done on the MCU. Current implementation on the RPie solution is looking on 3 values and will sort the current value out if the diff is to great to be possible. **Research needs to be done to find what the max RFD(Rate of force development) people have and leave in some more room. ** Filtering of unlikely values could be done on the MCU and then average filtering could be done on the receiver end unless the means high amount of data and powerdraw compare to doing the filtering on the MCU.
+ADC/MCU reads values from the loadcell with at least 100 SPS(to be revised). Don't know yet if some filtering shall be done on the MCU. Current implementation on the RPie solution is looking on 3 values and will sort the current value out if the diff is to great to be possible. **Research needs to be done to find what the max RFD(Rate of force development) people have and leave in some more room. ** Filtering of unlikely values could be done on the MCU and then average filtering could be done on the receiver end unless the means high amount of data and power draw compare to doing the filtering on the MCU.
 Reason for MCU filtering: 
 * Sends less data to the receiver - Potentially less power draw?
 * Less compute on the app/website
@@ -35,3 +37,9 @@ Did some tests using a temperature BLE service as a server on the PICO 2w. Works
 * https://docs.micropython.org/en/latest/library/bluetooth.html
 * https://github.com/micropython/micropython/blob/master/examples/bluetooth/ble_uart_peripheral.py
 * https://picockpit.com/raspberry-pi/everything-about-bluetooth-on-the-raspberry-pi-pico-w/
+* https://github.com/WebBluetoothCG/web-bluetooth
+* https://github.com/sputnikdev/bluetooth-gatt-parser/blob/master/src/main/resources/gatt/characteristic/org.bluetooth.characteristic.gap.appearance.xml
+* https://electrocredible.com/raspberry-pi-pico-w-bluetooth-ble-micropython/
+* https://googlechrome.github.io/samples/web-bluetooth/index.html
+* https://webbluetoothcg.github.io/web-bluetooth/#introduction
+* https://djajafer.medium.com/building-a-web-bluetooth-serial-monitor-for-raspberry-pico-wireless-24fa62735293
