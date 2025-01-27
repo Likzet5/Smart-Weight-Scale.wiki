@@ -38,6 +38,7 @@ Did some tests using a temperature BLE service as a server on the PICO 2w. Works
 * https://github.com/micropython/micropython/blob/master/examples/bluetooth/ble_uart_peripheral.py
 * https://picockpit.com/raspberry-pi/everything-about-bluetooth-on-the-raspberry-pi-pico-w/
 * https://github.com/WebBluetoothCG/web-bluetooth
+* https://github.com/ferrygun/raspberry-pico-webbluetooth/tree/main
 * https://github.com/sputnikdev/bluetooth-gatt-parser/blob/master/src/main/resources/gatt/characteristic/org.bluetooth.characteristic.gap.appearance.xml
 * https://electrocredible.com/raspberry-pi-pico-w-bluetooth-ble-micropython/
 * https://googlechrome.github.io/samples/web-bluetooth/index.html
