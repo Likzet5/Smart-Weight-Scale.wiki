@@ -32,6 +32,6 @@ Did some tests using a temperature BLE service as a server on the PICO 2w. Works
 * https://docs.flutter.dev/get-started/install/windows/mobile
 
 ## BLE
-https://docs.micropython.org/en/latest/library/bluetooth.html
-https://github.com/micropython/micropython/blob/master/examples/bluetooth/ble_uart_peripheral.py
-https://picockpit.com/raspberry-pi/everything-about-bluetooth-on-the-raspberry-pi-pico-w/
+* https://docs.micropython.org/en/latest/library/bluetooth.html
+* https://github.com/micropython/micropython/blob/master/examples/bluetooth/ble_uart_peripheral.py
+* https://picockpit.com/raspberry-pi/everything-about-bluetooth-on-the-raspberry-pi-pico-w/
