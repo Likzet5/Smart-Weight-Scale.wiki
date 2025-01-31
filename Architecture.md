@@ -32,6 +32,7 @@ Did some tests using a temperature BLE service as a server on the PICO 2w. Works
 # Resources
 ## App
 * https://docs.flutter.dev/get-started/install/windows/mobile
+* https://urish.medium.com/start-building-with-web-bluetooth-and-progressive-web-apps-6534835959a6
 
 ## BLE
 * https://docs.micropython.org/en/latest/library/bluetooth.html
